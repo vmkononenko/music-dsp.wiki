@@ -36,4 +36,4 @@ For the list of currently supported arguments check `main()` in _music-dsp/tests
 
 ## Debug configurations
 1. Select Run -> Debug Configurations...
-1. Follow steps from  [[#Arbitrary audio file|Run configurations section]].
+1. Follow steps from [[Run configurations section|https://github.com/vmkononenko/music-dsp/wiki/Setting-UP-Eclipse-IDE#arbitrary-audio-file]].
