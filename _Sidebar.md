@@ -2,4 +2,5 @@
 [Development](https://github.com/vmkononenko/music-dsp/wiki/Development)
   * [Development workflow](https://github.com/vmkononenko/music-dsp/wiki/Development-Workflow)
   * [Setting Up Development Environment](https://github.com/vmkononenko/music-dsp/wiki/Setting-Up-Development-Environment)
+    * [Setting up Eclipse IDE](https://github.com/vmkononenko/music-dsp/wiki/Setting-UP-Eclipse-IDE)
   * [Version Convention](https://github.com/vmkononenko/music-dsp/wiki/Version-Convention)
