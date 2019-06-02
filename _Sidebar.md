@@ -1,8 +1,7 @@
 # ToC
 [Design Notes](https://github.com/vmkononenko/music-dsp/wiki/Design-Notes)
-
-[HowTo's](https://github.com/vmkononenko/music-dsp/wiki/HowTo's)
-
+  * [Beat Detection](https://github.com/vmkononenko/music-dsp/wiki/Beat-Detection)
+[HowTo's](https://github.com/vmkononenko/music-dsp/wiki/HowTo's)<br>
 [Development](https://github.com/vmkononenko/music-dsp/wiki/Development)
   * [Development workflow](https://github.com/vmkononenko/music-dsp/wiki/Development-Workflow)
   * [Setting Up Development Environment](https://github.com/vmkononenko/music-dsp/wiki/Setting-Up-Development-Environment)
