@@ -1,0 +1,1 @@
+[Semantic versioning](https://semver.org/) has been adopted for the project.
