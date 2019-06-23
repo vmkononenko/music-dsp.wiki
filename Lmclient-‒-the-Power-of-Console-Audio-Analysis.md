@@ -1,8 +1,3 @@
-Check [source code](https://github.com/vmkononenko/music-dsp/tree/dev/client) and you'll find a `client/` folder containing a pretty versatile tool for audio analysis with `libmusic-dsp`. It's also an easy way to debug new library functionality.
-
-Compile the project with `-DWITH_CLIENT=1` and you'll get `lmclient` in the `bin/` dir (refer to [Setting Up Development Environment](https://github.com/vmkononenko/music-dsp/wiki/Setting-Up-Development-Environment) on how to build the project).
-
-Check some of its nifty features below.
 
 ## PCP - Pitch Class Profile
 
@@ -50,4 +45,4 @@ In order to find which chord that PCP corresponds to, the above used command has
 bin/lmclient -c -n 1 --legacy ../music-dsp/tests/test_sounds/chords_separate/C_chord_construction_guitarlessonworld.wav
 ```
 
-## Limitations
+## Beat detection
