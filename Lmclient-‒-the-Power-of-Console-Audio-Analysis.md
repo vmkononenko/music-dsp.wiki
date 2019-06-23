@@ -34,7 +34,7 @@ Now it's time to know which chord does that PCP from the previous section corres
   0:  ?? [0, 0.09]
   1:   C [0.09, 2.38]
 ```
-The library has detected chord see in the time interval from 0.09 to 2.38 seconds.
+The library has detected chord `C` in the time interval from 0.09 to 2.38 seconds.
 
 Play with `-w` to see how window size affects results.
 
