@@ -53,3 +53,20 @@ Let's see how the library will cope with automatic BPM detection task on "Losing
 62.7491
 ```
 While the song has original BPM of 125-126, the lib was having troubles distinguishing between those notes fractions and cut BPM in half - which is still accurate.
+
+You can have even more fun this feature by plotting beats along with audio time domain data. Here's how to do it step by step:
+1. Check `lmclient -h` ‒ it's full of useful hints ;) e.g.
+   ```
+   -b	detect BPM of the input audio
+		In combination with -t prints peaks at the beat indices along with time domain.
+   ```
+2. Use it!
+   ```
+   % bin/lmclient -b -t ~/Music/rem_-_losing-my-religion.wav > time_data.txt
+   ```
+3. Plot the data:
+   ```
+   gnuplot> set datafile separator ","
+   gnuplot> plot 'time_data.txt' using 1:2 with lines, '' using 1:3 with lines linewidth 2
+   ```
+4. Observe the results. If the algorithm did its job correctly, you'll see vertical lines nicely matching peaks along the waveform:
