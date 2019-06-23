@@ -4,7 +4,7 @@ Compile the project with `-DWITH_CLIENT=1` and you'll get `lmclient` in the `bin
 
 Check some of its nifty features below.
 
-## Pitch Class Profile
+## PCP - Pitch Class Profile
 
 Why start with the boring ones? Let's play the trump card and watch Pitch Class Profile of the audio piece right from terminal!
 ```
@@ -21,6 +21,29 @@ Why start with the boring ones? Let's play the trump card and watch Pitch Class 
   |                                   |     |     |     |  |            
   C C#  D D#  E  F F#  G G#  A A#  B  C C#  D D#  E  F F#  G G#  A A#  B
 ```
-Here you go! We chose a test sound with only one chord played, used `--pcp` for PCP output and `-n 1` to print PCP for only one window. The lib has done its math and found corresponding amplitudes for all notes.
+Here you go! We chose a test sound with only one chord played, used `--pcp` for PCP output and `-n 1` to print PCP for only one window. The lib has done its math and found corresponding amplitudes for all notes. What that means? Look for the answer in the next section.
+
+Check studies below to find more information on the PCP term and understand why it's built of 24 notes instead of 12.
+
+### Studies
+[1] 
+[2]
+
+## Find played chords
+Now it's time to know which chord does that PCP from the previous section correspond to.
+```
+% bin/lmclient -c ../music-dsp/tests/test_sounds/chords_separate/C_chord_construction_guitarlessonworld.wav 
+  0:  ?? [0, 0.09]
+  1:   C [0.09, 2.38]
+```
+The library has detected chord see in the time interval from 0.09 to 2.38 seconds.
+
+### Caveat
+In current version `-c` option benefits from HMM-based library chord detection mechanism. That means that chord detection is performed not on per PCP basis, but it takes into account all sequence.
+
+In order to find which chord that PCP corresponds to, the above used command has to be change to the following:
+```
+bin/lmclient -c -n 1 --legacy ../music-dsp/tests/test_sounds/chords_separate/C_chord_construction_guitarlessonworld.wav
+```
 
 ## Limitations
