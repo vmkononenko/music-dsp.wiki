@@ -23,6 +23,8 @@ Why start with the boring ones? Let's play the trump card and watch Pitch Class 
 ```
 Here you go! We chose a test sound with only one chord played, used `--pcp` for PCP output and `-n 1` to print PCP for only one window. The lib has done its math and found corresponding amplitudes for all notes. What that means? Look for the answer in the next section.
 
+Play with `-w` to see how window size affects results.
+
 Check studies below to find more information on the PCP term and understand why it's built of 24 notes instead of 12.
 
 ### Studies
@@ -37,6 +39,8 @@ Now it's time to know which chord does that PCP from the previous section corres
   1:   C [0.09, 2.38]
 ```
 The library has detected chord see in the time interval from 0.09 to 2.38 seconds.
+
+Play with `-w` to see how window size affects results.
 
 ### Caveat
 In current version `-c` option benefits from HMM-based library chord detection mechanism. That means that chord detection is performed not on per PCP basis, but it takes into account all sequence.
