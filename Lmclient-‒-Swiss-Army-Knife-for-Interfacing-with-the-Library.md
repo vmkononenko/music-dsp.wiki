@@ -4,8 +4,6 @@ Compile the project with `-DWITH_CLIENT=1` and you'll get `lmclient` in the `bin
 
 This article covers basic functionality. For more advanced nifty feature set check [Lmclient ‒ the Power of Console Audio Analysis](https://github.com/vmkononenko/music-dsp/wiki/Lmclient-‒-the-Power-of-Console-Audio-Analysis).
 
-## Print time and frequency domain data
-
 ## Limitations
 Lmclient uses `libsndfile` for opening files, hence file format support is limited to the list supported by the lib.
 
