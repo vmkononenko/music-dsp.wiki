@@ -26,8 +26,8 @@ Here you go! We chose a test sound with only one chord played, used `--pcp` for 
 Check studies below to find more information on the PCP term and understand why it's built of 24 notes instead of 12.
 
 ### Studies
-[1] Takuya Fujishima - Realtime Chord Recognition of Musical Sound: A System Using Common Lisp Music<br>
-[2] Matthias Mauch, Simon Dixon - Simultaneous Estimation of Chords and Musical Context From Audio
+1. Takuya Fujishima - Realtime Chord Recognition of Musical Sound: A System Using Common Lisp Music<br>
+1. Matthias Mauch, Simon Dixon - Simultaneous Estimation of Chords and Musical Context From Audio
 
 ## Find played chords
 Now it's time to know which chord does that PCP from the previous section correspond to.
