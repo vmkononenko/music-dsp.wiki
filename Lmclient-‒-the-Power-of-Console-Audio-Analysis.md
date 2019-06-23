@@ -55,7 +55,7 @@ Let's see how the library will cope with automatic BPM detection task on "Losing
 While the song has original BPM of 125-126, the lib was having troubles distinguishing between those notes fractions and cut BPM in half - which is still accurate.
 
 You can have even more fun this feature by plotting beats along with audio time domain data. Here's how to do it step by step:
-1. Check `lmclient -h` ‒ it's full of useful hints ;) e.g.
+1. Check `lmclient -h` ‒ it's full of useful hints, e.g.
    ```
    -b	detect BPM of the input audio
 		In combination with -t prints peaks at the beat indices along with time domain.
