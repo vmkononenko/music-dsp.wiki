@@ -1,3 +1,4 @@
+This article describes some more advanced functionality of the library and its console client. The basics are covered in the [corresponding wiki page](https://github.com/vmkononenko/music-dsp/wiki/Lmclient-%E2%80%92-Swiss-Army-Knife-for-Interfacing-with-the-Library).
 
 ## PCP - Pitch Class Profile
 
