@@ -1,5 +1,6 @@
 # ToC
 [Design Notes](https://github.com/vmkononenko/music-dsp/wiki/Design-Notes)
+
 [HowTo's](https://github.com/vmkononenko/music-dsp/wiki/HowTo's)
 
 [Development](https://github.com/vmkononenko/music-dsp/wiki/Development)
