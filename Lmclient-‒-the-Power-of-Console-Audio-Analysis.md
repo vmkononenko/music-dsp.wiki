@@ -70,3 +70,4 @@ You can have even more fun this feature by plotting beats along with audio time 
    gnuplot> plot 'time_data.txt' using 1:2 with lines, '' using 1:3 with lines linewidth 2
    ```
 4. Observe the results. If the algorithm did its job correctly, you'll see vertical lines nicely matching peaks along the waveform:
+![gnuplot result](https://imgur.com/nRLaXtU)
