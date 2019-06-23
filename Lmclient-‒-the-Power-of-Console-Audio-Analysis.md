@@ -47,3 +47,9 @@ bin/lmclient -c -n 1 --legacy ../music-dsp/tests/test_sounds/chords_separate/C_c
 ```
 
 ## Beat detection
+Let's see how the library will cope with automatic BPM detection task on "Losing my Religion" by R.E.M.:
+```
+% bin/lmclient -b ~/Music/rem_-_losing-my-religion.wav 
+62.7491
+```
+While the song has original BPM of 125-126, the lib was having troubles distinguishing between those notes fractions and cut BPM in half - which is still accurate.
