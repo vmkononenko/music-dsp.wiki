@@ -6,3 +6,6 @@ This article covers basic functionality. For more advanced nifty feature set che
 
 ## Print time and frequency domain data
 
+## Limitations
+Lmclient uses `libsndfile` for opening files, hence file format support is limited to the list supported by the lib.
+
