@@ -7,7 +7,7 @@ This article explains what each parameter is meant for so you can grasp how it c
 | Parameter | Range of Values | Description |
 |-----------|-----------------|-------------|
 |CFG_WINDOW_SIZE|no coded limits, use reasonable values e.g. `[1024..16384]`|Size of chunks to chop input audio before analysis.<br>Not used when [CFG_DYNAMIC_WINDOW](#CFG_DYNAMIC_WINDOW) is set.|
-|CFG_WINDOW_FUNC|WINDOW_FUNC_RECTANGULAR<br>WINDOW_FUNC_BLACKMAN<br>WINDOW_FUNC_HAMMING<br>WINDOW_FUNC_HANN|Window function to be applied before doing a [Time-Frequency Transform](#Time-Frequency Transform)|
+|CFG_WINDOW_FUNC|WINDOW_FUNC_RECTANGULAR<br>WINDOW_FUNC_BLACKMAN<br>WINDOW_FUNC_HAMMING<br>WINDOW_FUNC_HANN|Window function to be applied before doing a [Time-Frequency Transform](#time-frequency-transform-group)|
 |CFG_HOPS_PER_WINDOW|
 
 ## Beat Detection Group
