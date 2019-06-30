@@ -23,8 +23,8 @@ This article explains what each parameter is meant for so you can grasp how it c
 | Parameter | Range of Values | Description |
 |-----------|-----------------|-------------|
 |CFG_TFT_TYPE|TFT_TYPE_FFT<br>TFT_TYPE_CONSTANTQ|Specifies time-frequency transform to be used: either internal implementation of the Fast Fourier Transform or Constant Q Transform (`ext/cqtt` is an [external project](https://github.com/cannam/constant-q-cpp)). `TFT` interface from `tft.h` makes sure that switching between the two does not require extra coding.|
-|CFG_FFT_SIZE|                 |             |
-|CFG_FFT_AVG_WINDOW|                 |             |
+|CFG_FFT_SIZE|use reasonable power of 2, e.g. `[1024..16384]`|Specifies FFT window size.|
+|CFG_FFT_AVG_WINDOW|[1..)|Specifies averaging window for FFT results for denoising purposes.<br>See [Spectral Analysis of Signals](http://www.dspguide.com/ch9/1.htm) chapter of [dspguide.com](dspguide.com).|
 |CFG_FFT_HPS_HARMONICS|
 
 ## Filters Group
