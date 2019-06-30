@@ -35,7 +35,7 @@ This article explains what each parameter is meant for so you can grasp how it c
 ## HMM Chord Detection Group
 | Parameter | Range of Values | Description |
 |-----------|-----------------|-------------|
-|CFG_USE_HMM_TPLS|
+|CFG_USE_HMM_TPLS|0 or 1|Setting to one tells `ChordDetector` to use chord templates from `chord_tpls_hmm.h` (trained with `tools/tct_hmm.py`).<br>Setting to 0 will set `CFG_CHORD_SELF_TRANSITION_P` for self transition probability and `(1 - CFG_CHORD_SELF_TRANSITION_P) / (chords_total - 1)` for the rest of chords.|
 |CFG_CHORD_SELF_TRANSITION_P|[0-1)|Special value 0 means that self-transition probability (e.g. C -> C) is equal to transition probability to any other chord.|
 
 ## Misc
