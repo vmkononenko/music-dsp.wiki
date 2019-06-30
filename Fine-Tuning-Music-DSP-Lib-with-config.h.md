@@ -16,7 +16,7 @@ This article explains what each parameter is meant for so you can grasp how it c
 |-----------|-----------------|-------------|
 |CFG_DYNAMIC_WINDOW|defined or undefined|Enables or disables automatic window size selection in `getSegments()`.|
 |CFG_BEAT_INTERVAL_MIN<br>CFG_BEAT_INTERVAL_MAX|no coded limits, use reasonable values e.g. `[4096..8192]`|Define granularity of the automatically detected beat grid. Refer to the [corresponding wiki section](https://github.com/vmkononenko/music-dsp/wiki/Lmclient-%E2%80%92-the-Power-of-Console-Audio-Analysis#beat-detection) for an example.|
-|CFG_SILENCE_THRESHOLD_DB|
+|CFG_SILENCE_THRESHOLD_DB|no coded value|Everything below this value in DB is considered as silence from the envelope point of view. Check Envelope::isSilence() implementation.|
 
 ## Time-Frequency Transform Group
 
