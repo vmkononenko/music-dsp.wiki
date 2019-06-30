@@ -30,7 +30,7 @@ This article explains what each parameter is meant for so you can grasp how it c
 ## Filters Group
 | Parameter | Range of Values | Description |
 |-----------|-----------------|-------------|
-|CFG_MA_FILT_DF_DEFAULT
+|CFG_MA_FILT_DF_DEFAULT|integer value|Default downsamling factor for the moving average filter `MAFilter.`|
 
 ## HMM Chord Detection Group
 | Parameter | Range of Values | Description |
