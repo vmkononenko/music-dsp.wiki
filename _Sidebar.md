@@ -8,5 +8,6 @@
 [Development](https://github.com/vmkononenko/music-dsp/wiki/Development)
   * [Setting Up Development Environment](https://github.com/vmkononenko/music-dsp/wiki/Setting-Up-Development-Environment)
     * [Setting up Eclipse IDE](https://github.com/vmkononenko/music-dsp/wiki/Setting-UP-Eclipse-IDE)
+  * [Fine Tuning Music DSP Lib with config.h](https://github.com/vmkononenko/music-dsp/wiki/Fine-Tuning-Music-DSP-Lib-with-config.h)
   * [Development workflow](https://github.com/vmkononenko/music-dsp/wiki/Development-Workflow)
   * [Version Convention](https://github.com/vmkononenko/music-dsp/wiki/Version-Convention)
