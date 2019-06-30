@@ -36,7 +36,7 @@ This article explains what each parameter is meant for so you can grasp how it c
 | Parameter | Range of Values | Description |
 |-----------|-----------------|-------------|
 |CFG_USE_HMM_TPLS|
-|CFG_CHORD_SELF_TRANSITION_P|Special value 0 means that self-transition probability (e.g. C -> C) is equal to transition probability to any other chord.
+|CFG_CHORD_SELF_TRANSITION_P|[0-1)|Special value 0 means that self-transition probability (e.g. C -> C) is equal to transition probability to any other chord.|
 
 ## Misc
 | Parameter | Range of Values | Description |
